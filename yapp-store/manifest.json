@@ -1,0 +1,25 @@
+{
+  "apps" : [
+    {
+      "build" : 1,
+      "bundleIdentifier" : "com.yatink.mindbodysoul",
+      "category" : "Utilities",
+      "description" : "",
+      "developer" : "Yatin Kaushal",
+      "featured" : true,
+      "icon" : "https:\/\/y2dak.github.io\/yapp-store\/icons\/com-yatink-mindbodysoul.png",
+      "manifestPlist" : "https:\/\/y2dak.github.io\/yapp-store\/plists\/com-yatink-mindbodysoul-1.0-b1.plist",
+      "minimumOS" : "17.0",
+      "name" : "MindBodySoul",
+      "releaseDate" : "2026-05-05T16:06:41Z",
+      "releaseNotes" : "",
+      "screenshots" : [
+
+      ],
+      "size" : 5925026,
+      "tagline" : "",
+      "version" : "1.0"
+    }
+  ],
+  "updatedAt" : "2026-05-05T16:06:41Z"
+}
