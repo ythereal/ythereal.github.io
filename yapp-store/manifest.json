@@ -1,6 +1,7 @@
 {
   "apps" : [
     {
+      "banner" : "https:\/\/ythereal.github.io\/yapp-store\/banners\/com-yatink-mindbodysoul.png?v=1778006540",
       "build" : 1,
       "bundleIdentifier" : "com.yatink.mindbodysoul",
       "category" : "Utilities",
@@ -22,5 +23,5 @@
       "version" : "1.0"
     }
   ],
-  "updatedAt" : "2026-05-05T18:31:06Z"
+  "updatedAt" : "2026-05-05T18:42:20Z"
 }
