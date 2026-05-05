@@ -11,15 +11,16 @@
       "manifestPlist" : "https:\/\/ythereal.github.io\/yapp-store\/plists\/com-yatink-mindbodysoul-1.0-b1.plist",
       "minimumOS" : "17.0",
       "name" : "MindBodySoul",
-      "releaseDate" : "2026-05-05T18:25:04Z",
+      "releaseDate" : "2026-05-05T18:31:06Z",
       "releaseNotes" : "",
       "screenshots" : [
 
       ],
       "size" : 5925026,
       "tagline" : "",
+      "urlScheme" : "com.googleusercontent.apps.134510985314-sqfsikmf7rrhicsp01jmb30560ikdboo",
       "version" : "1.0"
     }
   ],
-  "updatedAt" : "2026-05-05T18:25:04Z"
+  "updatedAt" : "2026-05-05T18:31:06Z"
 }
