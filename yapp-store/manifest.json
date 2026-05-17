@@ -20,7 +20,26 @@
       "tagline" : "",
       "urlScheme" : "com.googleusercontent.apps.134510985314-sqfsikmf7rrhicsp01jmb30560ikdboo",
       "version" : "1.0"
+    },
+    {
+      "build" : 1,
+      "bundleIdentifier" : "com.yatin.nasphotos",
+      "category" : "Utilities",
+      "description" : "",
+      "developer" : "Yatin Kaushal",
+      "icon" : "https:\/\/ythereal.github.io\/yapp-store\/icons\/com-yatin-nasphotos.png",
+      "manifestPlist" : "https:\/\/ythereal.github.io\/yapp-store\/plists\/com-yatin-nasphotos-1.0.0-b1.plist",
+      "minimumOS" : "17.0",
+      "name" : "NasPhotos",
+      "releaseDate" : "2026-05-17T00:45:27Z",
+      "releaseNotes" : "",
+      "screenshots" : [
+
+      ],
+      "size" : 1054015,
+      "tagline" : "",
+      "version" : "1.0.0"
     }
   ],
-  "updatedAt" : "2026-05-05T19:52:15Z"
+  "updatedAt" : "2026-05-17T00:45:27Z"
 }
